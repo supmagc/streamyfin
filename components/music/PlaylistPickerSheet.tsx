@@ -25,8 +25,8 @@ import {
 } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Input } from "@/components/common/Input";
-import { Image } from "@/components/common/ServerImage";
 import { Text } from "@/components/common/Text";
+import { ArtworkImage } from "@/components/music/ArtworkImage";
 import { SHEET_HANDOFF_DELAY_MS } from "@/constants/Values";
 import { useAddToPlaylist } from "@/hooks/usePlaylistMutations";
 import { useSheetOpenState } from "@/hooks/useSheetOpenState";
@@ -220,7 +220,7 @@ export const PlaylistPickerSheet: React.FC<Props> = ({
                       marginRight: 12,
                     }}
                   >
-                    <Image
+                    <ArtworkImage
                       source={{
                         uri: getPlaylistImageUrl(playlist) || undefined,
                       }}
